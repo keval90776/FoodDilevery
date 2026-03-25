@@ -1,0 +1,13 @@
+# Next.js
+.next/
+out/
+build/
+node_modules/
+.env*.local
+.vercel
+
+# Misc
+.DS_Store
+*.swp
+.history/
+tsconfig.tsbuildinfo
